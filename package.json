@@ -1,6 +1,5 @@
 {
   "name": "simpleShope",
-  "homepage": "https://github.com/eslam985/simpleShope",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -9,9 +8,7 @@
     "build": "vite build",
     "lint": "eslint .",
     "preview": "vite preview",
-    "format": "prettier --write \"src/**/*.{js,jsx,css}\" index.html",
-    "predeploy": "npm run build",
-    "deploy": "gh-pages -d dist"    
+    "format": "prettier --write \"src/**/*.{js,jsx,css}\" index.html"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.3.5",
