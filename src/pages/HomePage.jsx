@@ -1,10 +1,10 @@
-import Content from "../components/home/Content";
+import ProductsList from "../components/home/ProductsList";
 
 const HomePage = () => {
   return (
-    <>
-      <Content />
-    </>
+    <main className="flex-1 mt-8">
+      <ProductsList />
+    </main>
   );
 };
 

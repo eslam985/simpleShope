@@ -1,4 +1,4 @@
-// /fundamentals/src/hooks/useShop.js
+// /simpleShope/src/hooks/useShop.js
 
 import { useContext } from "react";
 import ShopContext from "../context/ShopContext";

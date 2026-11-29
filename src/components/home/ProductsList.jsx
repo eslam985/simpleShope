@@ -1,7 +1,7 @@
-import useShop from "../hooks/useShop";
+import useShop from "../../hooks/useShop";
 
-import NotSearchResult from "./NotSearchResult";
-import ProductItem from "./ProductItem";
+import NotSearchResult from "../NotSearchResult";
+import ProductItem from "../ProductItem";
 
 function ProductsList() {
   const { filteredProducts } = useShop();

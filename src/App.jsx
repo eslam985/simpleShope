@@ -9,10 +9,11 @@ import CartPage from "./pages/CartPage";
 import HomePage from "./pages/HomePage";
 import ProductPage from "./pages/ProductPage";
 import Notification from "./components/Notification";
+import NotFoundPage from "./pages/errors/NotFoundPage";
 
 function App() {
   return (
-    <div className="flex min-h-screen flex-col gap-4">
+    <div className="flex min-h-screen flex-col">
       <ShopProvider>
         <Header />
         <Notification />
@@ -22,6 +23,7 @@ function App() {
           <Route path="/about" element={<AboutPage />} />
           <Route path="/cart" element={<CartPage />} />
           <Route path="/product/:id" element={<ProductPage />} />
+          <Route path="*" element={<NotFoundPage />} />
         </Routes>
         <Footer />
       </ShopProvider>

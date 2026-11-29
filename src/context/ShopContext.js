@@ -1,4 +1,4 @@
-// fundamentals/src/context/ShopContext.js
+// simpleShope/src/context/ShopContext.js
 import { createContext } from "react";
 
 const ShopContext = createContext(null);

@@ -1,4 +1,4 @@
-// fundamentals/src/context/ShopProvider.jsx
+// simpleShope/src/context/ShopProvider.jsx
 import ShopContext from "./ShopContext";
 import { useLocation, useNavigate } from "react-router";
 import { useEffect, useState } from "react";
